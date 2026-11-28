@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.7.0 — More at your fingertips
+_2026-11-28_
+Emoji, time zones, your bookmarks and Windows Settings, all from the same search bar. And a quick look at any file without opening it.
+
+### New in search
+- **Windows Settings.** Type `display`, `default apps` or `bluetooth` and go straight to that page of Windows Settings. Or `settings:` to browse them all.
+- **Emoji.** Type `emoji heart` or `emoji party`. Enter pastes it where you were typing, Ctrl+Enter copies it. The ones you use most come first.
+- **Bookmarks.** Your Chrome, Edge, Brave, Vivaldi and Opera bookmarks show up as you type, or `bookmarks:` for just those. Read on your PC only; turn it off in Settings → Search.
+- **Time zones and dates.** `time in tokyo`, `3pm london in istanbul`, `days until 25 dec`, `today + 30 days`, `week`.
+
+### Get more done
+- **Quick look.** Press Shift+Space on a file or folder to preview it beside Pounce: pictures, text and code, folder contents, PDFs and more. Esc closes it.
+- **Window actions.** `left half`, `right third`, `maximise`, `centre window` or `next monitor` arrange the window you were in.
+- **Pinned clipboard items.** Press Ctrl+P on a clipboard item to keep it at the top for good. Pinned items don't count toward the last 50.
+
 ## 0.6.0 — A proper welcome
 _2026-11-21_
 Pounce now shows you around the first time you open it, and tells you what changed after every update.

@@ -63,11 +63,17 @@ shows what's new, and installs with one click. Every update is signed by Coursio
 | 🚀 **Apps** | Every installed app, desktop and Microsoft Store, with its real icon. Fuzzy matching: `vsc` finds Visual Studio Code. |
 | 📄 **Files** | Everything Windows indexes, or every drive instantly when [Everything](https://www.voidtools.com) is running. |
 | 🪟 **Window switcher** | Type part of a window's title or app and jump straight to it. |
-| 📋 **Clipboard history** | The last 50 things you copied, text and images. <kbd>Enter</kbd> pastes. |
-| 🎯 **Scopes** | `apps:`, `files:`, `windows:`, `clipboard:`, `web:`, `actions:`, `snippets:` search just one thing. |
+| 📋 **Clipboard history** | The last 50 things you copied, text and images. <kbd>Enter</kbd> pastes; <kbd>Ctrl</kbd>+<kbd>P</kbd> pins the ones you keep. |
+| 🎯 **Scopes** | `apps:`, `files:`, `windows:`, `clipboard:`, `web:`, `actions:`, `snippets:`, `settings:`, `emoji:`, `bookmarks:` search just one thing. |
 | 🧮 **Maths & conversions** | `12*7+sqrt(16)`, `5 km in miles`, `72f to c`, `100 usd to try`. |
 | ⚙️ **System actions** | Dark mode, volume, sleep, lock, restart, shut down, empty Recycle Bin, screenshot. |
 | ✂️ **Snippets & quick links** | `;date` pastes today's date; `gh pounce`, `yt`, `wiki`, `maps` open searches. |
+| ⚙️ **Windows Settings** | `display`, `default apps`, `bluetooth`: straight to that page of Windows Settings. |
+| 😀 **Emoji** | `emoji heart` pastes ❤️ where you were typing. |
+| 🔖 **Bookmarks** | Your Chrome, Edge, Brave, Vivaldi and Opera bookmarks, as you type. |
+| 🕒 **Time zones & dates** | `time in tokyo`, `3pm london in istanbul`, `days until 25 dec`, `today + 30 days`. |
+| 👁️ **Quick look** | <kbd>Shift</kbd>+<kbd>Space</kbd> previews a file or folder without opening it. |
+| 🪟 **Window actions** | `left half`, `right third`, `maximise`, `centre window`, `next monitor`. |
 | ⌨️ **Commands** | `> ipconfig` runs it in Command Prompt. |
 | 🌐 **Web** | Type `github.com` to open it, or search Google in your default browser. |
 | 🎨 **15 themes, 3 styles, your own colour** | Pick a palette, or build a theme from any colour on screen. |
@@ -96,6 +102,9 @@ Not sure which prefix? Type `:` to see them all, and press <kbd>Enter</kbd> on o
 | `web:` | The web | `google:` |
 | `actions:` | System actions | `action:` `do:` `sys:` |
 | `snippets:` | Snippets and quick links | `snip:` |
+| `settings:` | Windows Settings pages | `set:` |
+| `emoji:` | Emoji | |
+| `bookmarks:` | Browser bookmarks | `bm:` |
 
 Drive paths such as `c:\` still search files, as before.
 
@@ -112,7 +121,8 @@ even if it's minimised. `windows:` lists every open window.
 
 Type `clipboard:` (or just `clip`) to see the last 50 things you copied, text and images. <kbd>Enter</kbd> pastes it
 into the window you were using. History is stored only on your PC, encrypted with your Windows account, and copies from
-password managers are skipped. Turn it off or clear it in **Settings → Search**.
+password managers are skipped. Press <kbd>Ctrl</kbd>+<kbd>P</kbd> on an item to pin it: pinned items stay at the top and don't count toward the 50.
+Turn history off or clear it in **Settings → Search**.
 
 <p align="center">
   <img src="docs/shot-clipboard.png" width="70%" alt="Clipboard history (Wildfire theme, Compact style)">
@@ -147,6 +157,65 @@ Manage both in **Settings → Snippets**.
 <p align="center">
   <img src="docs/shot-snippets.png" width="49%" alt="Snippets (Sunset theme, Ledger style)">
   <img src="docs/shot-command.png" width="49%" alt="Run a command with >">
+</p>
+
+### ⚙️ Windows Settings
+
+Type what you'd look for in Windows Settings, such as `display`, `default apps`, `bluetooth`, `startup apps` or
+`night light`, and <kbd>Enter</kbd> opens that page. Over 50 pages, in your language. `settings:` lists them all.
+
+<p align="center">
+  <img src="docs/shot-winsettings.png" width="70%" alt="Windows Settings pages (Aurora theme)">
+</p>
+
+### 😀 Emoji
+
+Type `emoji` and a word, such as `emoji heart` or `emoji party`. <kbd>Enter</kbd> pastes it where you were typing,
+<kbd>Ctrl</kbd>+<kbd>Enter</kbd> copies it. The ones you use most come first.
+
+<p align="center">
+  <img src="docs/shot-emoji.png" width="70%" alt="Emoji (Candy theme)">
+</p>
+
+### 🔖 Bookmarks
+
+Bookmarks from Chrome, Edge, Brave, Vivaldi and Opera show up as you type, or type `bookmarks:` for just those.
+Pounce reads them from your browsers' files on your PC and never sends them anywhere. Turn it off in **Settings → Search**.
+
+<p align="center">
+  <img src="docs/shot-bookmarks.png" width="70%" alt="Bookmarks (Sunset theme)">
+</p>
+
+### 🕒 Time zones and dates
+
+- **Time zones:** `time in tokyo`, `london time`, `3pm london in istanbul`, `15:30 in new york`
+- **Dates:** `days until 25 dec`, `days since 1 jan 2026`, `today + 30 days`, `in 2 weeks`, `3 days ago`, `week`
+
+<kbd>Enter</kbd> copies the answer. Worked out on your PC with Windows' own time zone data.
+
+<p align="center">
+  <img src="docs/shot-time.png" width="70%" alt="Time zones and dates (Midnight theme, Ledger style)">
+</p>
+
+### 👁️ Quick look
+
+Press <kbd>Shift</kbd>+<kbd>Space</kbd> on a file or folder to preview it beside Pounce: pictures, text and code,
+folder contents, and PDFs, videos and documents when Windows has a thumbnail for them. Move up and down to preview
+the next one; <kbd>Esc</kbd> closes it.
+
+<p align="center">
+  <img src="docs/shot-quicklook.png" width="100%" alt="Quick look on a text file">
+</p>
+
+### 🪟 Window actions
+
+Arrange the window you were in before you opened Pounce: `left half`, `right half`, `top half`, `bottom half`,
+`left third`, `centre third`, `right third`, `maximise`, `almost maximise`, `centre window`, `restore`, `minimise`,
+and `next monitor` when you have more than one screen.
+
+<p align="center">
+  <img src="docs/shot-window.png" width="49%" alt="Window actions (Neon theme)">
+  <img src="docs/shot-pinned.png" width="49%" alt="Pinned clipboard items (Wildfire theme, Compact style)">
 </p>
 
 ## 👋 Welcome tour & What's New
@@ -216,6 +285,8 @@ English, Deutsch, Español, Français, Italiano, Português (Brasil), Nederlands
 | **Open Pounce** | <kbd>Ctrl</kbd>+<kbd>Space</kbd> · <kbd>Alt</kbd>+<kbd>Space</kbd> · <kbd>Win</kbd>+<kbd>S</kbd> · left-click the tray icon |
 | Open the selected result | <kbd>Enter</kbd> |
 | Show in Explorer | <kbd>Ctrl</kbd>+<kbd>Enter</kbd> |
+| Quick look at a file or folder | <kbd>Shift</kbd>+<kbd>Space</kbd> |
+| Pin a clipboard item | <kbd>Ctrl</kbd>+<kbd>P</kbd> |
 | Move through results | <kbd>↑</kbd> <kbd>↓</kbd> · <kbd>Tab</kbd> |
 | Clear search / leave a scope / close | <kbd>Esc</kbd> |
 | Settings | <kbd>Ctrl</kbd>+<kbd>,</kbd> · the ⚙ button · right-click the tray icon |
@@ -224,6 +295,7 @@ English, Deutsch, Español, Français, Italiano, Português (Brasil), Nederlands
 | Run a command | Start with `>` |
 | Clipboard history | `clipboard:` or `clip` |
 | Paste a snippet | `;` and its keyword, e.g. `;date` |
+| Paste an emoji | `emoji` and a word, e.g. `emoji heart` |
 | More actions on a result | Right-click it · or the keyboard's menu key |
 | Move the bar | Drag its top edge or the bottom hint bar · double-click either to re-centre |
 | Change theme / style | Type `theme` or `style` · right-click the bar · Settings → Appearance |
