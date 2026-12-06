@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1 — 2026-12-06
+- **Faster after a restart.** Pounce remembers your app list, so search works the moment it opens, and it gets your recent items' icons ready in the background.
+- **Quicker to start.** Pounce now reuses the work .NET did the last time it started.
+- **Closes cleanly** when you sign out or shut down Windows.
+
 ## 0.7.0 — More at your fingertips
 _2026-11-28_
 Emoji, time zones, your bookmarks and Windows Settings, all from the same search bar. And a quick look at any file without opening it.
